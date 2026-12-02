@@ -3,6 +3,14 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Missões de Clã",
+      "data": "02/12/2026",
+      "mudancas": [
+        "Corrigido o erro que às vezes impedia o clã de fazer a Carga Submersa e a Invasão ao Laboratório: a missão iniciava no tablet, mas o local e os objetivos não apareciam",
+        "Os avisos de missão do clã agora chegam para todos os membros online, sem precisar relogar"
+      ]
+    },
+    {
       "versao": "Sistema de Streamers",
       "data": "25/11/2026",
       "mudancas": [
