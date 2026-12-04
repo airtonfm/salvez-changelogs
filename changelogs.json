@@ -3,6 +3,18 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Baús, Termogênico e Missões de Clã",
+      "data": "04/12/2026",
+      "mudancas": [
+        "Baú Comum da zona segura: agora tem 100 espaços (antes 40). O peso continua 100 kg",
+        "Baú VIP: agora tem 200 espaços (antes 75). O peso continua 200 kg",
+        "Baú do clã: dobrou de 200 para 400 espaços",
+        "Termogênico Avançado: corrigido. Agora ele remove completamente o frio do seu personagem",
+        "Missões de clã com desertores (Comboio dos Desertores, Laboratório dos Desertores e Carga do Tratado): levar o combate para uma zona segura agora faz a missão falhar na hora, e os desertores somem",
+        "A missão volta para o tablet e o clã pode tentar de novo. Mantenham o confronto fora das zonas seguras"
+      ]
+    },
+    {
       "versao": "Ranking dos Clãs",
       "data": "03/12/2026",
       "mudancas": [
