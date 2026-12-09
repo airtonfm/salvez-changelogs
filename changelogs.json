@@ -3,6 +3,13 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Baús dos Clãs",
+      "data": "09/12/2026",
+      "mudancas": [
+        "Ajustada de forma definitiva a quantidade de slots dos baús dos clãs: agora são 400 slots"
+      ]
+    },
+    {
       "versao": "Tião, Livros e Molotov",
       "data": "09/12/2026",
       "mudancas": [
