@@ -3,6 +3,19 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Tião, Livros e Molotov",
+      "data": "09/12/2026",
+      "mudancas": [
+        "Tião, o contrabandista das zonas vermelhas: novo NPC que negocia dentro das zonas vermelhas, onde não tem regra do Tratado",
+        "Tião: a cada tempestade ele aparece em uma zona vermelha diferente (são 6 pontos possíveis). O blip no mapa mostra onde ele está",
+        "Tião: tudo é pago em Reais, na mão. Compras e vendas são feitas por carrinho: escolha a quantidade de cada item e finalize tudo de uma vez",
+        "Tião: cada sobrevivente pode finalizar 10 compras e 10 vendas por tempestade",
+        "Livros: agora vocês podem conseguir com o Tião as páginas para criar os livros",
+        "Molotov: adicionamos o molotov ao servidor. Agora você pode usar o molotov para combater as hordas de zumbis",
+        "Molotov: o dano em players é quase irrisório, ninguém vai morrer por causa dele. O foco é o combate aos zumbis"
+      ]
+    },
+    {
       "versao": "Baús, Termogênico e Missões de Clã",
       "data": "04/12/2026",
       "mudancas": [
