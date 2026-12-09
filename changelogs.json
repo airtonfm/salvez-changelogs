@@ -3,6 +3,13 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Tijolos de Coca",
+      "data": "09/12/2026",
+      "mudancas": [
+        "Corrigida a aparição dos tijolos de coca na Ilha Bela: agora estão mais fáceis de encontrar (antes estava quase impossível localizar)"
+      ]
+    },
+    {
       "versao": "Baús dos Clãs",
       "data": "09/12/2026",
       "mudancas": [
