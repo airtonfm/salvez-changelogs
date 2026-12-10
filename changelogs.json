@@ -3,6 +3,20 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "O Ceifador de Zumbis",
+      "data": "10/12/2026",
+      "mudancas": [
+        "Novo desafio do Tratado: o Ceifador quer descobrir quem é o melhor matador de zumbi entre os sobreviventes. Ele está marcado no mapa",
+        "Como funciona: fale com o Ceifador e uma das 3 zonas do mapa é sorteada. Ela aparece no mapa com GPS e você tem 20 minutos para chegar",
+        "Entrou, começou: ao pisar na zona o relógio dispara e você tem 30 minutos para matar o máximo de zumbis. Quando o tempo zera, a ceifa é registrada e o pagamento cai na sua mão",
+        "Perde a ceifa quem sair da zona, morrer dentro dela ou desistir com /sairdaceifa. Uma parede laranja e um aviso aparecem quando você chega perto da borda",
+        "Só vale kill sua, a pé e dentro da zona (atropelar zumbi não conta). Um ceifador por zona: se as três estiverem ocupadas, espere alguém terminar",
+        "Pagamento por zumbi, conforme a colocação da sua ceifa no ranking da cidade: 1º lugar R$ 5, 2º lugar R$ 4, 3º lugar R$ 3, do 4º em diante R$ 2. É preciso matar pelo menos 20 zumbis para receber",
+        "Prêmio do dia: a melhor ceifa do dia leva 200 SLV-COIN. O dia fecha à meia-noite e o prêmio cai sozinho na conta do vencedor, mesmo que ele esteja offline",
+        "No painel do Ceifador você vê as regras, o ranking da cidade, o ranking de hoje (aba HOJE) e as zonas"
+      ]
+    },
+    {
       "versao": "Tijolos de Coca",
       "data": "09/12/2026",
       "mudancas": [
