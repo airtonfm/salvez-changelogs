@@ -3,6 +3,20 @@
   "maximo": 8,
   "lista": [
     {
+      "versao": "Atualização Geral",
+      "data": "17/12/2026",
+      "mudancas": [
+        "Itens médicos: não têm mais durabilidade",
+        "Inventário: agora é possível desmontar o palete direto no inventário. Clique com o botão direito no item e escolha Desmontar",
+        "Inventário: agora é possível criar papel a partir da madeira do mesmo jeito. Clique com o botão direito no item e escolha Criar papel",
+        "Lenhador: ajustado, agora é possível cancelar a animação",
+        "Carregamento Contestado: criada uma zona em volta do carregamento que impede a entrada de veículos durante a ação. Quem tentar entrar dirigindo é barrado, então a disputa pela carga é a pé",
+        "Zumbis: aumentada a quantidade de zumbis pelo mapa. É pouca coisa, mas vocês vão notar",
+        "Veículos: aumentada a quantidade de veículos criados pelo mapa quando o servidor reinicia",
+        "Tião: agora ele compra as peças dos veículos desmanchados: porta, capô, porta-malas, roda, pneu, freio, transmissão danificada e turbina"
+      ]
+    },
+    {
       "versao": "O Ceifador de Zumbis",
       "data": "10/12/2026",
       "mudancas": [
